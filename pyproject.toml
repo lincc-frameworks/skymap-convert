@@ -21,7 +21,7 @@ dependencies = [
     # Core dependencies
     "numpy>=1.21",
     "astropy>=7.0",
-    "matplotlib>=3.4",
+    "matplotlib>=3.11.2",
 ]
 
 # On a mac, install optional dependencies with `pip install '.[dev]'` (include the single quotes)
