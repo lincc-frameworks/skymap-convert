@@ -4,7 +4,9 @@
 -->
 [![Template](https://img.shields.io/badge/Template-LINCC%20Frameworks%20Python%20Project%20Template-brightgreen)](https://lincc-ppt.readthedocs.io/en/latest/)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/lincc-frameworks/skymap-convert/smoke-test.yml)](https://github.com/lincc-frameworks/skymap-convert/actions/workflows/smoke-test.yml)
+
 [![PyPI](https://img.shields.io/pypi/v/skymap_convert?color=blue&logo=pypi&logoColor=white)](https://pypi.org/project/skymap_convert/)
+[![Conda](https://img.shields.io/conda/vn/conda-forge/skymap-convert.svg?color=blue&logo=condaforge&logoColor=white)](https://anaconda.org/conda-forge/skymap-convert)
 
 # Skymap Convert
 A dependency-light package for skymap operations--use the LSST skymap without the LSST stack.
@@ -17,6 +19,8 @@ Made for use within [lsdb-rubin](https://github.com/astronomy-commons/lsdb-rubin
 ```bash
 pip install skymap-convert
 ```
+
+The package is also available via `conda-forge`.
 
 2. Import a skymap reader.
 ```python
